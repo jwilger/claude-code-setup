@@ -15,6 +15,7 @@ The main conversation is an **orchestrator only**. It coordinates work but never
 Use the Task tool to launch agents with proper context. Agents have zero memory - provide full context every time.
 
 ---
+---
 
 ## Task-Based Workflow
 
